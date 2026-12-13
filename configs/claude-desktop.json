@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "taiz-vj": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "http://localhost:8090/mcp"
+      ]
+    }
+  }
+}

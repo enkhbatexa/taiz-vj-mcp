@@ -1,0 +1,4 @@
+# ~/.codex/config.toml
+[mcp_servers.taiz-vj]
+command = "npx"
+args = ["-y", "mcp-remote", "http://localhost:8090/mcp"]

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "taiz-vj": {
+      "url": "http://localhost:8090/mcp"
+    }
+  }
+}
