@@ -66,6 +66,10 @@ See [docs/tools.md](docs/tools.md).
 - Холбох тохиргоо: дээрх хүснэгт, `configs/` хавтас.
 - 49 хэрэгсэл, LED-ийн зургийг `snapshot`-аар хардаг, устгах үйлдлүүд тэмдэглэгээтэй, show-ийн өөрчлөлт бүр Undo-той.
 
+## Contact / Холбоо барих
+
+hello@taizshow.com · https://taizshow.com
+
 ## License
 
 The files in this repository (documentation and example configurations) are MIT licensed. Taiz VJ itself is a separate product with its own licence.
